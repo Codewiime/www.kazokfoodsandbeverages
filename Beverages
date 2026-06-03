@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kazok Foods & Beverages</title>
+
+<style>
+    body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+        background: #fffaf3;
+        color: #333;
+        line-height: 1.6;
+    }
+
+    header {
+        background: #d35400;
+        color: white;
+        padding: 25px 15px;
+        text-align: center;
+    }
+
+    header h1 {
+        margin: 0;
+        font-size: 32px;
+    }
+
+    nav {
+        background: #e67e22;
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        padding: 10px;
+        gap: 15px;
+    }
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        font-weight: bold;
+    }
+
+    .hero {
+        background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url('https://images.unsplash.com/photo-1604908177522-0403e0c8f0b6') center/cover;
+        color: white;
+        text-align: center;
+        padding: 80px 20px;
+    }
+
+    .hero h2 {
+        font-size: 38px;
+        margin: 0;
+    }
+
+    .section {
+        max-width: 900px;
+        margin: auto;
+        padding: 40px 20px;
+    }
+
+    .section h2 {
+        text-align: center;
+        color: #d35400;
+    }
+
+    .card {
+        background: white;
+        padding: 20px;
+        margin-top: 15px;
+        border-radius: 10px;
+        box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        text-align: center;
+    }
+
+    footer {
+        background: #d35400;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+    }
+
+    .btn {
+        background: #27ae60;
+        color: white;
+        padding: 12px 18px;
+        border-radius: 5px;
+        text-decoration: none;
+        display: inline-block;
+        margin-top: 10px;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Kazok Foods & Beverages</h1>
+    <p>Fresh Taste • Quality Service • Trusted Brand</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<div class="hero">
+    <h2>Fresh Food & Natural Drinks</h2>
+</div>
+
+<section class="section" id="about">
+    <h2>About Us</h2>
+    <p>
+        Kazok Foods & Beverages delivers fresh, tasty and affordable food and drinks.
+        We focus on quality, hygiene and customer satisfaction.
+    </p>
+</section>
+
+<section class="section" id="products">
+    <h2>Our Products</h2>
+
+    <div class="card">
+        <h3>Natural Juices</h3>
+        <p>Fresh fruit drinks made daily.</p>
+    </div>
+
+    <div class="card">
+        <h3>Snacks</h3>
+        <p>Local tasty snacks for everyone.</p>
+    </div>
+
+    <div class="card">
+        <h3>Catering Services</h3>
+        <p>We handle food for events and parties.</p>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact Us</h2>
+
+    <p>📞 +234 XXX XXX XXXX</p>
+    <p>📧 info@kazokfoods.com</p>
+
+    <a class="btn" href="https://wa.me/234XXXXXXXXXX">Chat on WhatsApp</a>
+</section>
+
+<footer>
+    <p>&copy; 2026 Kazok Foods & Beverages</p>
+</footer>
+
+</body>
+</html>
